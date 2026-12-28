@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Midnight Echoes at Northstar Hall</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f6f4ed; color: #171717; font: 24px Arial, sans-serif }
+    main { position: relative; width: 1200px; height: 650px; padding: 52px 58px; overflow: hidden }
+    .poster { position: absolute; right: 0; top: 0; width: 585px; height: 650px }
+    header { font-size: 27px; font-weight: bold; letter-spacing: -1px }
+    header span { color: #ee4827; font-size: 32px }
+    h1 { width: 530px; font-size: 99px; letter-spacing: -6px; line-height: .94; margin: 70px 0 30px }
+    p { margin: 0 0 8px; color: #4a4943 }
+    #seats { font-size: 20px; margin-top: 32px }
+    button { margin-top: 14px; padding: 15px 26px; font: bold 22px Arial, sans-serif; border: none; border-radius: 8px; background: #191919; color: white }
+    button:disabled { background: #1b4b3b }
+  </style>
+</head>
+<body>
+  <main>
+    <header><span>✦</span> Northstar Hall</header>
+    <h1>Midnight Echoes</h1>
+    <p>Friday, June 18 · 8 PM</p>
+    <p><a href="#seats" style="color: inherit">Balcony</a> · General admission</p>
+    <p id="seats">3 seats left</p>
+    <button id="reserve">Reserve a seat</button>
+    <svg aria-hidden="true" class="poster" viewBox="0 0 585 650" xmlns="http://www.w3.org/2000/svg">
+      <rect width="585" height="650" fill="#10131c"/>
+      <g fill="none" stroke="#40373a">
+        <circle cx="294" cy="315" r="237"/>
+        <circle cx="294" cy="315" r="259"/>
+        <circle cx="294" cy="315" r="285"/>
+      </g>
+      <circle cx="294" cy="315" r="210" fill="#ff5429"/>
+      <path fill="#ff8752" d="M86 344H502A210 210 0 0 1 86 344"/>
+      <g fill="#fff5e0">
+        <path d="M82 74L86 98L110 102L86 106L82 130L78 106L54 102L78 98Z M484 170L487 186L503 189L487 192L484 208L481 192L465 189L481 186Z"/>
+        <circle cx="395" cy="58" r="2"/><circle cx="128" cy="170" r="3"/><circle cx="222" cy="55" r="2"/>
+        <circle cx="54" cy="268" r="2"/><circle cx="545" cy="107" r="3"/><circle cx="529" cy="262" r="2"/>
+      </g>
+      <path fill="#c53b21" d="M0 290L117 352L184 334L333 419L440 350L530 371L585 310V650H0Z"/>
+      <path fill="#772923" d="M0 303L67 325L275 437L401 393L449 375L501 381L585 320V650H0Z"/>
+      <path fill="#11131a" d="M0 315L120 386L225 421L327 466L493 396L585 375V650H0Z"/>
+      <g fill="none" stroke="#d26343" stroke-width="2">
+        <path d="M0 371Q130 402 238 473T585 402 M0 405Q98 412 232 493T585 444 M0 438Q110 442 230 515T585 480 M0 476Q102 469 230 537T585 513 M0 513Q128 500 233 565T585 548 M0 556Q107 536 228 590T585 590 M0 603Q106 575 226 622T585 626 M0 646Q100 617 218 654"/>
+      </g>
+    </svg>
+  </main>
+  <script>
+    const reserve = document.querySelector('#reserve')
+    reserve.onclick = () => {
+      document.querySelector('#seats').textContent = '2 seats left'
+      reserve.textContent = 'Seat reserved'
+      reserve.disabled = true
+    }
+  </script>
+</body>
+</html>

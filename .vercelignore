@@ -1,0 +1,12 @@
+.cache/
+.env*
+.next/
+.vercel/
+node_modules/
+tests/
+*.tsbuildinfo
+next-env.d.ts
+*.log
+before.png
+screenshot.png
+capture.mjs

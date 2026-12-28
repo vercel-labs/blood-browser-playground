@@ -1,0 +1,9 @@
+{
+  "name": "blood-playground-worker",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "playwright-core": "1.66.1",
+    "turndown": "7.2.5"
+  }
+}
